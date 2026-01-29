@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A bright and modern study space with a person focused on their laptop, suggesting a productive learning environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1597933471507-1ca5765185d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvbmxpbmUlMjBsZWFybmluZ3xlbnwwfHx8fDE3Njk2NjM4NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online learning"
+    },
+    {
+      "id": "tutor-1",
+      "description": "Profile picture of Dr. Eleanor Vance",
+      "imageUrl": "https://images.unsplash.com/photo-1756588534346-e8899364757b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMHNjaWVudGlzdHxlbnwwfHx8fDE3Njk1OTExMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman scientist"
+    },
+    {
+      "id": "tutor-2",
+      "description": "Profile picture of Marcus Holloway",
+      "imageUrl": "https://images.unsplash.com/photo-1713947503813-da5351679a0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwcHJvZ3JhbW1lcnxlbnwwfHx8fDE3Njk2NzkxOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man programmer"
+    },
+    {
+      "id": "tutor-3",
+      "description": "Profile picture of Sofia Reyes",
+      "imageUrl": "https://images.unsplash.com/photo-1600188769045-bc6026bfc8cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHdyaXRlcnxlbnwwfHx8fDE3Njk1OTExNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman writer"
+    },
+    {
+      "id": "tutor-4",
+      "description": "Profile picture of Ben Carter",
+      "imageUrl": "https://images.unsplash.com/photo-1613063021031-700013a4f2d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjB0ZWFjaGVyfGVufDB8fHx8MTc2OTY2MjQ5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man teacher"
+    }
+  ]
 }
