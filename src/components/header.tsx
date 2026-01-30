@@ -1,6 +1,6 @@
 'use client';
 
-import { BookOpenCheck, Menu, Bot, Home, Users, LogIn, User, LogOut } from 'lucide-react';
+import { BookOpenCheck, Menu, Bot, Home, Users, LogIn, User, LogOut, MessageSquare } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useAuth, useUser } from '@/firebase';
@@ -24,6 +24,7 @@ const navLinks = [
   { href: '/', label: 'Home', icon: Home },
   { href: '/tutors', label: 'Tutors', icon: Users },
   { href: '/match', label: 'AI Matcher', icon: Bot },
+  { href: '/chat', label: 'Chatbot', icon: MessageSquare },
 ];
 
 export default function Header() {
